@@ -107,8 +107,8 @@ const TESTIMONIALS = [
 
 const FAQS = [
   { q: "¿Cómo funciona la asesoría de Fabio Vadillo?", a: "Recibes un servicio personalizado y experto en la gestión de tus pólizas, asegurando que siempre tengas la protección más eficaz y el respaldo total ante cualquier eventualidad." },
-  { q: "¿Qué pasa si tengo un accidente o emergencia de madrugada?", a: "Ya no contarás solo con el soporte de la compañía elegida, sino que seré tu aliado en todo el proceso para que no pierdas tiempo valioso en un momento crítico." },
-  { q: "¿Puedo trasladar mi seguro actual con ustedes?", a: "Sí, puedes trasladar tu póliza vigente sin perder beneficios ni antigüedad. Nos encargamos del proceso de optimización completo ante la aseguradora." },
+  { q: "¿Qué pasa si tengo un accidente o emergencia de madrugada?", a: "Seré tu aliado en todo el proceso para que no pierdas tiempo valioso en un momento crítico." },
+  { q: "¿Puedo trasladar mi seguro actual con ustedes?", a: "Sí, puedes trasladar tu póliza vigente sin perder beneficios ni antigüedad. Me encargo personalmente del proceso de optimización completo ante la aseguradora." },
   { q: "¿Es necesario ir a una oficina para contratar?", a: "No. Todo el proceso puede realizarse 100% de forma digital y remota, desde cualquier lugar de Lima o el Perú." },
   { q: "¿Es necesario ser cliente de un banco para el desgravamen?", a: "No necesariamente. Te asesoro sobre las opciones disponibles según tu crédito hipotecario vigente y tu situación particular." },
 ];
@@ -314,7 +314,7 @@ export default function Index() {
                 Tu futuro,<br />
                 bien asegurado<br />
                 <span className="text-teal font-extrabold relative inline-block">
-                  Atención directa, 24/7
+                  atención directa, 24/7
                   <svg className="absolute w-full h-2 md:h-3 -bottom-1 left-0 text-teal/30" viewBox="0 0 100 10" preserveAspectRatio="none">
                     <path d="M0 5 Q 50 10 100 5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
                   </svg>
@@ -322,7 +322,7 @@ export default function Index() {
               </h1>
 
               <p className="text-slate-300 text-base md:text-lg mb-8 md:mb-10 leading-relaxed font-normal hero-animate hero-animate-delay-2">
-                <strong className="text-white font-medium">Administramos</strong> una cartera limitada de clientes, garantizando una gestión dedicada y la defensa de tus intereses.
+                <strong className="text-white font-medium">Administro</strong> una cartera limitada de clientes, priorizando una gestión dedicada y la defensa de tus intereses.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-10 md:mb-14 hero-animate hero-animate-delay-3">
@@ -424,7 +424,6 @@ export default function Index() {
                     { name: "LA POSITIVA", domain: "lapositiva.com.pe" },
                     { name: "SANITAS", domain: "sanitasperu.com" },
                     { name: "CHUBB", domain: "chubb.com" },
-                    { name: "CRP", domain: "crp.com.pe" },
                   ].map(({ name, domain }) => (
                     <div key={name} className="flex items-center gap-2 group/logo cursor-default">
                       <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white overflow-hidden shadow-sm border border-gray-100 group-hover/logo:border-teal/30 group-hover/logo:shadow-md transition-all duration-300 grayscale opacity-50 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 flex-shrink-0">
@@ -698,9 +697,6 @@ export default function Index() {
                 </div>
                 <div className="text-center sm:text-left flex-1">
                   <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1.5">
-                    <span className="text-[10px] font-black uppercase tracking-wider text-[#0074C5] bg-[#0074C5]/10 px-2 py-0.5 rounded-md">
-                      Respaldo Gremial
-                    </span>
                     <span className="text-xs font-bold text-[#2D4B71]">Cámara de Comercio de Lima</span>
                   </div>
                   <p className="text-xs text-gray-600 leading-relaxed font-medium">
